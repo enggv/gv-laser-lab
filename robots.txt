@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://enggv.github.io/gv-laser-lab/sitemap.xml

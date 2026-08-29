@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">GV LASER LAB техническа илюстрация</title>
+  <desc id="description">Неутрално място за бъдеща одобрена снимка от работилницата.</desc>
+  <rect width="1200" height="630" fill="#202624"/>
+  <g fill="none" stroke="#c76b38">
+    <path d="M120 130h680v370H120z" stroke-width="3"/>
+    <circle cx="895" cy="315" r="185" stroke-width="3"/>
+    <path d="M120 315h960M460 130v370M790 130l210 370" stroke-width="2" opacity=".5"/>
+  </g>
+  <path d="M160 455 735 175" stroke="#f1f0eb" stroke-width="8"/>
+  <circle cx="735" cy="175" r="12" fill="#f1f0eb"/>
+  <text x="120" y="565" fill="#f1f0eb" font-family="system-ui, sans-serif" font-size="28" letter-spacing="6">GV LASER LAB · IMAGE SLOT</text>
+</svg>

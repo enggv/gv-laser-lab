@@ -1,3 +1,3 @@
-:HL["/gv-laser-lab/_next/static/chunks/0mz_i466a3_ps.css","style"]
+:HL["/gv-laser-lab/_next/static/chunks/0vd5kx0o1yf2x.css","style"]
 :HL["/gv-laser-lab/images/connected-business/forma-960.webp","image",{"imageSrcSet":"/gv-laser-lab/images/connected-business/forma-480.webp 480w, /gv-laser-lab/images/connected-business/forma-960.webp 960w, /gv-laser-lab/images/connected-business/forma-1440.webp 1440w","imageSizes":"(max-width: 760px) 100vw, 58vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(bg)","param":null,"prefetchHints":4208,"slots":{"children":{"name":"nfc-qr-tabelki","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"f5aOe0Mf4czwDBAERO_KI"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(bg)","param":null,"prefetchHints":4208,"slots":{"children":{"name":"nfc-qr-tabelki","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"ppStlhsah-uD-Egh62S4x"}

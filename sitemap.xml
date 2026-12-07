@@ -5,31 +5,23 @@
 <xhtml:link rel="alternate" hreflang="bg" href="https://enggv.github.io/gv-laser-lab/bg/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://enggv.github.io/gv-laser-lab/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://enggv.github.io/gv-laser-lab/bg/" />
-<changefreq>weekly</changefreq>
-<priority>1</priority>
 </url>
 <url>
 <loc>https://enggv.github.io/gv-laser-lab/</loc>
 <xhtml:link rel="alternate" hreflang="bg" href="https://enggv.github.io/gv-laser-lab/bg/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://enggv.github.io/gv-laser-lab/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://enggv.github.io/gv-laser-lab/bg/" />
-<changefreq>weekly</changefreq>
-<priority>1</priority>
 </url>
 <url>
 <loc>https://enggv.github.io/gv-laser-lab/nfc-qr-tabelki/</loc>
 <xhtml:link rel="alternate" hreflang="bg" href="https://enggv.github.io/gv-laser-lab/nfc-qr-tabelki/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://enggv.github.io/gv-laser-lab/en/nfc-qr-signs/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://enggv.github.io/gv-laser-lab/nfc-qr-tabelki/" />
-<changefreq>monthly</changefreq>
-<priority>0.7</priority>
 </url>
 <url>
 <loc>https://enggv.github.io/gv-laser-lab/en/nfc-qr-signs/</loc>
 <xhtml:link rel="alternate" hreflang="bg" href="https://enggv.github.io/gv-laser-lab/nfc-qr-tabelki/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://enggv.github.io/gv-laser-lab/en/nfc-qr-signs/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://enggv.github.io/gv-laser-lab/nfc-qr-tabelki/" />
-<changefreq>monthly</changefreq>
-<priority>0.7</priority>
 </url>
 </urlset>

@@ -1,2 +1,2 @@
-:HL["/gv-laser-lab/_next/static/chunks/0vd5kx0o1yf2x.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(bg)","param":null,"prefetchHints":4208,"slots":{"children":{"name":"poveritelnost","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"qMI1lhlqGJZJ5A9fuAKMy"}
+:HL["/gv-laser-lab/_next/static/chunks/0dql-pqs6xza3.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(bg)","param":null,"prefetchHints":4208,"slots":{"children":{"name":"poveritelnost","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"lanKfZz9VnV9E6Y2RxPbt"}
